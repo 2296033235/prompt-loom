@@ -2,17 +2,26 @@
 
 把还在构思的内容、项目或创意，打磨成可以粘贴到新对话里执行的提示词。Prompt Loom 会和你确定关键取舍，展开不同路线，检查它们是否讲得通、做得出来，然后把结论写进成稿。
 
-## 在 Codex 中使用
+## 安装与使用
 
-在支持技能安装的 Codex 中发送下面这句话，或手动将 `skills/prompt-loom` 整个目录复制到用户目录下的 `.agents/skills/`。运行时无需单独安装其他技能。
+Prompt Loom 采用 Agent Skills 格式。将仓库中的 `skills/prompt-loom` 整个目录添加到所用工具的技能目录，具体位置以该工具的说明为准。Prompt Loom 可独立运行。 [查看支持 Agent Skills 的客户端](https://agentskills.io/clients)
+
+如果你的工具支持通过对话安装技能，可以发送这条指令。
 
 ```text
-请从 GitHub 仓库 2296033235/prompt-loom 的 skills/prompt-loom 目录安装这个用户级技能。
+请从 GitHub 仓库 2296033235/prompt-loom 的 skills/prompt-loom 目录安装 Prompt Loom，并使用当前工具的用户级技能目录。
 ```
 
-安装后，直接用“我想”“帮我”“我要”等表达自己的想法、目标或需求，Codex 会结合整句判断是否自动调用。比如“我想做一个校园播客”“帮我规划社团招新”“我要做一个个人网站”。想显式指定时输入 `$prompt-loom`。如果你明确要求按已定规格直接执行，Codex 会按原请求办理。
+安装后，可以通过所用工具的技能菜单或调用语法选择 `prompt-loom`，也可以在对话中说“请用 Prompt Loom 帮我把校园播客的想法整理成提示词”。支持自动匹配技能的工具也可以根据“我想做一个校园播客”“帮我规划社团招新”等表达，结合上下文判断是否调用。你明确要求按已定规格直接执行时，工具会按原请求办理。
 
-当前聊天提供交互式提问工具时，Prompt Loom 会用可点击问题卡片收集选择，包括第一问、路线选择、审查补问和交付格式确认。其他聊天会显示编号选项或开放问题。
+当前工具支持交互式提问时，Prompt Loom 会用可点击的卡片提问，例如选择方案或确认交付格式。其他环境下会用文字提问。
+
+<details>
+<summary>Codex 安装示例</summary>
+
+将 `skills/prompt-loom` 整个目录复制到用户目录下的 `.agents/skills/`。安装后可输入 `$prompt-loom` 显式调用。
+
+</details>
 
 ## 三个阶段
 
